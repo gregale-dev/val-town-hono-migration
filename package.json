@@ -1,0 +1,7 @@
+{
+  "name": "val-town-hono-migration",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "bun run index.ts" },
+  "dependencies": { "hono": "4.13.23" }
+}
